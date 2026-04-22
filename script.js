@@ -3,6 +3,13 @@
 const form = document.getElementById("form");
 const input = document.getElementById('input-item');
 const list = document.getElementById('shopping-list');
+const toast = document.getElementById('toast');
+const toastClose = toast.querySelector('.toast-close');
+
+// Fecha o toast ao clicar no botão X
+toastClose.addEventListener('click', function () {
+    toast.hidden = true;
+});
 
 
 // Capta o evento de submit do formulário
@@ -65,5 +72,9 @@ list.addEventListener('click', function (event) {
         //   2. Substituir listItem.remove() por listItem.classList.add('item-removing')
         //      e ouvir o evento 'animationend' para chamar listItem.remove() ao final.
         listItem.remove();
+
+        // Exibe o toast de confirmação de remoção.
+        // O atributo 'hidden' controla a visibilidade — removê-lo mostra o elemento.
+        toast.hidden = false;
     }
 });
