@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Background */
+    --background-primary: #F4F5FB;
+    --background-secondary: #ffffff5d;
+
+    /* Brand */
+    --color-brand: #CA3884;
+    --color-brand-hover: #A52C6B;
+    --color-danger: #C93847;
+
+    /* Content */
+    --content-primary: #080B12;
+    --content-secondary: #374151;
+    --content-tertiary: #9CA3AF;
+    --always-white: #FFFFFF;
+
+    /* Border */
+    --border-primary: #D1D5DB;
+    --border-hover: #B9C2D0;
+
+    /* Typography */
+    --font-family: 'Inter', sans-serif;
+    --title: 700 24px/32px var(--font-family);
+    --label: 600 16px/20px var(--font-family);
+    --paragraph: 500 16px/20px var(--font-family);
+    --link: 500 14px/16px var(--font-family);
+}
+
+body {
+    font: var(--paragraph);
+    color: var(--content-primary);
+    background-color: #F7CCDB;
+    background-image: repeating-linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0) 0px,
+        rgba(255, 255, 255, 0) 56px,
+        rgba(255, 255, 255, 0.45) 56px,
+        rgba(255, 255, 255, 0.45) 76px
+    );
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1, h2, h3 {
+    font: inherit;
+}
+
+img {
+    max-width: 100%;
+}
+
+ul {
+    list-style: none;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+    font: inherit;
+}
+
+input {
+    outline: none;
+    border: none;
+    font: inherit;
+}
+
+.container {
+    max-width: 712px;
+    padding-inline: 24px;
+    margin-inline: auto;
+}

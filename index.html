@@ -1,11 +1,90 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lista de Compras</title>
+    <title>Quicklist</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/index.css">
 </head>
+
 <body>
-    
+
+    <header>
+        <img src="assets/icons/LogoQuicklist.png" alt="">
+        <img src="assets/icons/quicklist.png" alt="Quicklist">
+    </header>
+
+    <main class="container">
+
+        <a href="#" class="link-back">
+            <img src="assets/icons/back-icon-text.svg" alt="Voltar">
+        </a>
+
+        <h1>Compras da semana</h1>
+
+        <form id="form">
+            <input type="text" id="input-item" name="item" placeholder="Adicione um novo item">
+            <button type="submit" class="btn-primary">Adicionar item</button>
+        </form>
+
+        <ul id="shopping-list">
+
+            <!-- Exemplo de item normal -->
+            <li class="list-item">
+                <label class="item-label">
+                    <input type="checkbox" class="item-checkbox">
+                    <span class="item-text">Pão de forma</span>
+                </label>
+                <button class="item-delete" aria-label="Remover item">
+                    <img src="assets/icons/trash.png" alt="">
+                </button>
+            </li>
+            <li class="list-item">
+                <label class="item-label">
+                    <input type="checkbox" class="item-checkbox">
+                    <span class="item-text">Café preto</span>
+                </label>
+                <button class="item-delete" aria-label="Remover item">
+                    <img src="assets/icons/trash.png" alt="">
+                </button>
+            </li>
+            <li class="list-item">
+                <label class="item-label">
+                    <input type="checkbox" class="item-checkbox">
+                    <span class="item-text">Suco de laranja</span>
+                </label>
+                <button class="item-delete" aria-label="Remover item">
+                    <img src="assets/icons/trash.png" alt="">
+                </button>
+            </li>
+            <li class="list-item">
+                <label class="item-label">
+                    <input type="checkbox" class="item-checkbox">
+                    <span class="item-text">Bolacha</span>
+                </label>
+                <button class="item-delete" aria-label="Remover item">
+                    <img src="assets/icons/trash.png" alt="">
+                </button>
+            </li>
+        </ul>
+
+        <div id="toast" class="toast" role="alert" aria-live="assertive">
+            <img src="assets/icons/warning-circle-filled.svg" alt="">
+            <span>O item foi removido da lista</span>
+            <button class="toast-close" aria-label="Fechar notificação">
+                <img src="assets/icons/close-icon.svg" alt="">
+            </button>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
 </body>
+
 </html>
